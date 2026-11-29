@@ -5,13 +5,12 @@
 :root {
   color-scheme: light dark;
   --paper: #f6f5f1; --ink: #1d1d1b; --soft: #5f5e58; --rule: #dcdad3; --hover: #ecebe5; --well: #eae8e1; --raised: #ffffff;
-  --live: #3f8f5b;
   --ease: cubic-bezier(.32, .72, 0, 1);
   --sans: var(--font-sans), system-ui, -apple-system, 'Segoe UI', sans-serif;
   --serif: var(--font-serif), Georgia, 'Times New Roman', serif;
 }
 @media (prefers-color-scheme: dark) {
-  :root { --paper: #191a17; --ink: #efeee6; --soft: #a9aba1; --rule: #3a3d35; --hover: #24261f; --well: #262822; --raised: #3a3c35; --live: #67b884; }
+  :root { --paper: #191a17; --ink: #efeee6; --soft: #a9aba1; --rule: #3a3d35; --hover: #24261f; --well: #262822; --raised: #3a3c35; }
 }
 * { box-sizing: border-box; }
 body { margin: 0; background: var(--paper); color: var(--ink); font: 15px/1.65 var(--sans); -webkit-font-smoothing: antialiased; }
@@ -26,9 +25,7 @@ button { font: inherit; color: inherit; cursor: pointer; }
 /* ---------- Home: one screen, name on the left, sections on the right ---------- */
 .home { min-height: 100vh; min-height: 100svh; padding: 48px 64px; display: grid; grid-template-columns: minmax(0, 5fr) minmax(0, 7fr); gap: 72px; max-width: 1600px; margin-inline: auto; }
 .home-left { display: flex; flex-direction: column; justify-content: space-between; gap: 32px; min-height: calc(100svh - 96px); }
-.status { display: inline-flex; align-items: center; gap: 10px; margin: 0 0 36px; font-size: 13px; color: var(--soft); }
-.status-dot { width: 7px; height: 7px; border-radius: 50%; background: var(--live); animation: pulse 2.4s var(--ease) infinite; }
-@keyframes pulse { 0% { box-shadow: 0 0 0 0 color-mix(in srgb, var(--live) 45%, transparent); } 70%, 100% { box-shadow: 0 0 0 9px transparent; } }
+.status { margin: 0 0 36px; font-size: 13px; color: var(--soft); }
 .home-name { font: 600 clamp(56px, 6.6vw, 104px)/.95 var(--sans); letter-spacing: -.05em; margin: 0 0 28px; }
 .home-bio { font-size: 16px; line-height: 1.65; color: var(--soft); max-width: 420px; margin: 0; }
 .dot-field { display: block; width: 100%; flex: 1 1 0; min-height: 110px; max-height: 240px; color: var(--ink); touch-action: pan-y; cursor: crosshair; }

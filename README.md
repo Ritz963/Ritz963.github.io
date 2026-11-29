@@ -1,6 +1,6 @@
 # Ritvik Thakur — Portfolio
 
-A minimal Next.js portfolio, statically exported for GitHub Pages. The home page includes projects, expandable work experience, education, skills, and a pointer- and keyboard-accessible dot sculpture.
+A Next.js portfolio, statically exported for GitHub Pages. The home page is a single screen: name and bio on the left, and Work / Experience / About tabs on the right.
 
 ## Development
 
@@ -20,12 +20,13 @@ The build writes `out/`. All routes use trailing slashes so project URLs work on
 
 ## Editing
 
-- Home page and skills: `src/app/page.tsx`
-- Work experience disclosures: `src/components/ExperienceEntry.tsx`
+- Home page (left column): `src/app/page.tsx`
+- Tabs, education and skills: `src/components/HomeIndex.tsx`
+- Projects: `src/lib/projects.ts`
 - Work experience: `src/lib/experience.ts`
 - Case studies: `src/app/apps/*/page.mdx`
-- Appearance: `src/app/globals.css`
-- Interactive sculpture: `src/components/DotSculpture.tsx`
+- Styles: `src/app/globals.css`
+- Dot field: `src/components/DotField.tsx`
 
 ## Deployment
 
@@ -33,4 +34,4 @@ GitHub Pages must use **GitHub Actions** as its source. Pushes to `main` build a
 
 ## Design
 
-A restrained, typography-led layout with a self-hosted Newsreader display face, the original paper/ink palette, and generous spacing. The dot sculpture is the only expressive motion; project rows and experience disclosures stay still. Both light and dark system themes are supported. The font license is included in `public/fonts/`.
+Inter for text, with a self-hosted Newsreader for headings (license in `public/fonts/`). Light and dark themes follow the system setting, and motion is turned off under `prefers-reduced-motion`.
